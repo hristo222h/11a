@@ -16,7 +16,7 @@ namespace Stipendii
 
             try
             {
-                Stipendia s1 = new Stipendia("Petar", "Otlichen uspeh",25 ,5.68, false, 600);
+                Stipendia s1 = new Stipendia();
                 s1.Izvejdane();
                 Console.WriteLine();
 
@@ -65,24 +65,25 @@ namespace Stipendii
                 foreach (var u in dobri)
                 {
                     u.IzvejdaneOcenka();
+                    Console.WriteLine();
+
                 }
-                Console.WriteLine();
 
                 var naiDobur = uchenici.OrderByDescending(x => x.Uspeh).FirstOrDefault();
                 Console.WriteLine("Uchenici s nai visok uspeh: ");
                 if (naiDobur != null)
                 {
                     naiDobur.IzvejdaneOcenka();
+                    Console.WriteLine();
                 }
-                Console.WriteLine();
 
                 Console.WriteLine("Sortirane po semeen dohod: ");
                 var sortirani = uchenici.OrderBy(x => x.Dohod);
                 foreach (var u in sortirani)
                 {
                     u.IzvejdaneDohod();
+                    Console.WriteLine();
                 }
-                Console.WriteLine();
             }
             catch (Exception ex)
             {

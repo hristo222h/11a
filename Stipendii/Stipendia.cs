@@ -66,6 +66,16 @@ namespace Stipendii
             Dohod = dohod;
         }
 
+        public Stipendia()
+        {
+            Ime = "Petur";
+            Vid = "Otlichen uspeh";
+            Razmer = 25;
+            Uspeh = 5.78;
+            Nakazania = false;
+            Dohod = 800;
+        }
+
         public void Izvejdane()
         {
             Console.WriteLine("Ime: " + Ime);
